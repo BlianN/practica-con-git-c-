@@ -4,7 +4,7 @@ using namespace std;
 
 int main(){
 
-    cout <<"hola mundo"<< endl;
+    cout <<"Hola Pol, estamos usando Git"<< endl;
     
     return 0;
 }
